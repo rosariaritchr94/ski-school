@@ -130,15 +130,37 @@ eventi:
         en: upcoming events…
         fr: prochains événements…
     - foto: /foto/eventi/eventi/lista/1/foto.jpg
-      titolo: {}
-      testo: {}
+      data: 2026-12-31
+      titolo:
+        it: 'FIACCOLATA DI FINE ANNO '
+        en: END-OF-YEAR TORCHLIGHT PROCESSION
+        fr: Retraite aux flambeaux de fin d'année
+      testo:
+        it: Fiaccolata di fine anno nel bellissimo borghetto di lillaz
+        en: End-of-Year Torchlight Procession in the Beautiful Village of Lillaz
+        fr: >-
+          Procession aux flambeaux de fin d'année dans le magnifique village de
+          Lillaz
       scritta:
         it: presto in bacheca!
         en: coming soon!
         fr: bientôt au tableau !
     - foto: /foto/eventi/eventi/lista/2/foto.jpg
-      titolo: {}
-      testo: {}
+      data: 2027-01-02
+      titolo:
+        it: FESTA DI INIZIO ANNO
+        en: START-OF-YEAR PARTY
+        fr: FÊTE DE DÉBUT D'ANNÉE
+      testo:
+        it: >-
+          Musica, vin brulé e falò, per una serata in compagnia dei
+          professionisti della montagna. 
+        en: >-
+          Music, mulled wine, and a bonfire—an evening spent in the company of
+          mountain professionals.
+        fr: >-
+          Musique, vin chaud et feu de camp, pour une soirée en compagnie des
+          professionnels de la montagne.
       scritta:
         it: restate con noi ❄
         en: stay tuned ❄
