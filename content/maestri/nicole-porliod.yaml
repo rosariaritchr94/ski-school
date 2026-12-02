@@ -1,8 +1,9 @@
-nome: "NICOLE PORLIOD"
+nome: NICOLE PORLIOD
 ruolo:
-  it: "Maestro di SCI NORDICO"
-  en: "NORDIC SKI instructor"
-  fr: "Moniteur de SKI NORDIQUE"
-disciplina: "Sci Nordico"
-foto: "/foto/maestri/nicole-porliod/foto.jpg"
+  it: Maestro di SCI NORDICO
+  en: NORDIC SKI instructor
+  fr: Moniteur de SKI NORDIQUE
+disciplina: Sci Nordico
+foto: /foto/maestri/nicole-porliod/foto.jpg
 ordine: 30
+attivo: false
