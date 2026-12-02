@@ -1,7 +1,8 @@
-nome: "Ilenia Noussan"
+nome: Ilenia Noussan
 ruolo:
-  it: "Maestro di SCI NORDICO"
-  en: "NORDIC SKI instructor"
-  fr: "Moniteur de SKI NORDIQUE"
-disciplina: "Sci Nordico"
+  it: Maestro di SCI NORDICO
+  en: NORDIC SKI instructor
+  fr: Moniteur de SKI NORDIQUE
+disciplina: Sci Nordico
 ordine: 280
+attivo: false
