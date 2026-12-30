@@ -109,27 +109,7 @@ eventi:
     en: Events board
     fr: Tableau des événements
   lista:
-    - foto: /foto/eventi/eventi/lista/0/foto.jpeg
-      data: 2026-12-05
-      titolo:
-        it: FESTA DI INIZIO STAGIONE
-        en: SEASON OPENING PARTY
-        fr: FÊTE DE DÉBUT DE SAISON
-      testo:
-        it: >-
-          Musica, falò dei maestri e accensione dell'albero di natale. Ritrovo
-          in piazza Chanoux alle ore 17.00.
-        en: >-
-          Music, a bonfire hosted by the ski instructors, and the lighting of
-          the Christmas tree. Meet in Piazza Chanoux at 5:00 PM
-        fr: >-
-          Musique, feu de joie des moniteurs de ski et illumination du sapin de
-          Noël. Rendez-vous sur la place Chanoux à 17h00.
-      scritta:
-        it: prossimi eventi…
-        en: upcoming events…
-        fr: prochains événements…
-    - foto: /foto/eventi/eventi/lista/1/foto.jpg
+    - foto: /foto/eventi/eventi/lista/0/foto.jpg
       data: 2026-12-31
       titolo:
         it: 'FIACCOLATA DI FINE ANNO '
@@ -145,7 +125,7 @@ eventi:
         it: presto in bacheca!
         en: coming soon!
         fr: bientôt au tableau !
-    - foto: /foto/eventi/eventi/lista/2/foto.jpg
+    - foto: /foto/eventi/eventi/lista/1/foto.jpeg
       data: 2027-01-02
       titolo:
         it: FESTA DI INIZIO ANNO
@@ -165,6 +145,23 @@ eventi:
         it: restate con noi ❄
         en: stay tuned ❄
         fr: restez avec nous ❄
+    - foto: /foto/eventi/eventi/lista/2/foto.jpg
+      data: 0027-01-05
+      titolo:
+        it: 'BEFANA SUGLI SCI '
+        en: 'THE BEFANA ON SKIS '
+        fr: LA SOCIERE SUR LES SKIS
+      testo:
+        it: >-
+          Una Befana sciatrice potrebbe apparire sulle piste da sci, chissà se
+          ci porterà anche qualche caramella !
+        en: >-
+          A skiing Befana might appear on the ski slopes—who knows, maybe she’ll
+          even bring us some candy!
+        fr: >-
+          Une Befana skieuse pourrait apparaître sur les pistes de ski ; qui
+          sait, peut-être nous apportera-t-elle aussi quelques bonbons !
+      scritta: {}
 linkUtili:
   - titolo:
       it: Comune di Cogne
