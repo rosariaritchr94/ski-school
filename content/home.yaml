@@ -121,10 +121,7 @@ eventi:
         fr: >-
           Procession aux flambeaux de fin d'année dans le magnifique village de
           Lillaz
-      scritta:
-        it: presto in bacheca!
-        en: coming soon!
-        fr: bientôt au tableau !
+      scritta: {}
     - foto: /foto/eventi/eventi/lista/1/foto.jpeg
       data: 2027-01-02
       titolo:
@@ -141,10 +138,7 @@ eventi:
         fr: >-
           Musique, vin chaud et feu de camp, pour une soirée en compagnie des
           professionnels de la montagne.
-      scritta:
-        it: restate con noi ❄
-        en: stay tuned ❄
-        fr: restez avec nous ❄
+      scritta: {}
     - foto: /foto/eventi/eventi/lista/2/foto.jpg
       data: 2027-01-05
       titolo:
